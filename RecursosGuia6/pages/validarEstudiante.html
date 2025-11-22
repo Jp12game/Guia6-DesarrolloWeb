@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="../bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="../css/styles.css" rel="stylesheet" />
+    <link rel="icon" href="../img/js.png" sizes="32x32" type="image/png" />
+    <title>Registro académico</title>
+</head>
+
+<body>
+    <main class="d-flex flex-nowrap">
+        <div class="d-flex flex-column flex-shrink-0 p-3 text-bg-dark nav-bar">
+            <a href="../index.html"
+                class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none">
+                <img src="../img/js.png" alt="" width="32" height="32" class="me-2" />
+                <span class="fs-4">JavaScript</span>
+            </a>
+            <hr />
+            <ul class="nav nav-pills flex-column mb-auto">
+                <li class="nav-item">
+                    <a href="../pages/registroAcademico.html" class="nav-link text-white">
+                        <i class="bi bi-file-spreadsheet"></i>
+                        Registro académico
+                    </a>
+                </li>
+                <li>
+                    <a href="../pages/tablasMultiplicar.html" class="nav-link text-white">
+                        <i class="bi bi-person-workspace"></i>
+                        Tablas de multiplicar
+                    </a>
+                </li>
+                <li>
+                    <a href="../pages/promedioNotas.html" class="nav-link text-white">
+                        <i class="bi bi-file-earmark-medical"></i>
+                        Promedio notas
+                    </a>
+                </li>
+                <li>
+                    <a href="../pages/arreglo.html" class="nav-link text-white">
+                        <i class="bi bi-box"></i>
+                        Arreglo
+                    </a>
+                </li>
+                <li>
+                    <a href="../pages/validarEstudiante.html" class="nav-link text-white active">
+                        <i class="bi bi-geo"></i>
+                        Validar Estudiante
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="d-flex flex-column flex-shrink-0 p-3 colum-container contenedor">
+            <div class="container-fluid py-5">
+                <div class="row">
+                    <div class="col-md-8">
+                        <div class="h-100 p-4 bg-light border rounded-3">
+                            <h3>Datos de estudiantes</h3>
+
+                            <form onsubmit="return false">
+
+                                <div class="row mb-3">
+                                    <label for="inputCarnet" class="col-sm-3 col-form-label">Carnet</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control" id="inputCarnet" maxlength="5">
+                                    </div>
+                                </div>
+
+                                <div class="row mb-3">
+                                    <label for="inputNombre" class="col-sm-3 col-form-label">Nombres</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control" id="inputNombre">
+                                    </div>
+                                </div>
+
+                                <div class="row mb-3">
+                                    <label for="inputApellido" class="col-sm-3 col-form-label">Apellidos</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control" id="inputApellido">
+                                    </div>
+                                </div>
+
+                                <div class="row mb-3">
+                                    <label for="inputDUI" class="col-sm-3 col-form-label">DUI</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control" id="inputDUI" placeholder="########-#">
+                                    </div>
+                                </div>
+
+                                <div class="row mb-3">
+                                    <label for="inputNIT" class="col-sm-3 col-form-label">NIT</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control" id="inputNIT" placeholder="####-######-###-#">
+                                    </div>
+                                </div>
+
+                                <div class="row mb-3">
+                                    <label for="inputNacimiento" class="col-sm-3 col-form-label">Nacimiento</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control" id="inputNacimiento" placeholder="dd/mm/yyyy">
+                                    </div>
+                                </div>
+
+                                <div class="row mb-3">
+                                    <label for="inputCorreo" class="col-sm-3 col-form-label">Correo</label>
+                                    <div class="col-sm-9">
+                                        <input type="email" class="form-control" id="inputCorreo">
+                                    </div>
+                                </div>
+
+                                <div class="row mb-3">
+                                    <label for="inputEdad" class="col-sm-3 col-form-label">Edad</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control" id="inputEdad">
+                                    </div>
+                                </div>
+
+                                <button type="button" class="btn btn-success" id="idBtnValidar">
+                                   <i class="bi bi-check-circle"></i> 
+                                   Validar
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/validacionEstudiante.js" defer></script>
+</body>
+
+</html>
